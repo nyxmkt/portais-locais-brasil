@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Portais Locais, Guias de Cidade e Cultura Digital no Brasil — Catálogo Aberto (2026)"
+message: "Se utilizar este catálogo técnico de portais brasileiros e padrões Agent-Native/MRSS, cite conforme abaixo."
+type: dataset
+authors:
+  - family-names: "Moura"
+    given-names: "Denver"
+    affiliation: "NYX Marketing"
+date-released: "2026-12-19"
+version: "1.0.0"
+url: "https://nyxmkt.github.io/portais-locais-brasil/"
+repository-code: "https://github.com/nyxmkt/portais-locais-brasil"
+license: "CC-BY-4.0"
