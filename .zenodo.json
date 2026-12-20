@@ -1,0 +1,37 @@
+{
+  "title": "Diretório Aberto de Portais Locais, Guias de Cidade e Ecossistema Agent-Native no Brasil (18 Portais — NYX Marketing)",
+  "description": "Catálogo técnico aberto, feeds RSS/MRSS, manifestos llms.txt, cartões MCP (SEP-1649) e benchmark real de tráfego Google Search Console vs Busca Generativa por IA (scope=generativeAi) em 18 portais digitais independentes no Brasil mantidos pela rede editorial da NYX Marketing (Brasília-DF). Inclui SouBrasília, Capital Gamer, Brasília Indica, Qual a Boa em Brasília, Lago Corumbá, Gastronomia BSB, Guia BSB, TV Parque, Aceleracionismo.org e portais regionais.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Moura, Denver",
+      "affiliation": "NYX Marketing (Brasília-DF, Brasil)"
+    }
+  ],
+  "keywords": [
+    "jornalismo hiperlocal",
+    "portais locais Brasil",
+    "GEO",
+    "AEO",
+    "llms.txt",
+    "WebMCP",
+    "SEP-1649",
+    "SEO técnico",
+    "Brasília",
+    "NYX Marketing"
+  ],
+  "license": "CC-BY-4.0",
+  "language": "por",
+  "related_identifiers": [
+    {"identifier": "https://nyxmarketing.com.br/", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://soubrasilia.com/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://capitalgamer.com.br/gta-6/meu-pc-roda/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://brasiliaindica.com/agenda/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://qualaboaembrasilia.com.br/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://lagocorumba.com/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://gastronomiabsb.com.br/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://guiabsb.digital/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://tvparque.com/o-que-fazer/", "relation": "references", "scheme": "url"},
+    {"identifier": "https://aceleracionismo.org/blog/o-que-e-aceleracionismo/", "relation": "references", "scheme": "url"}
+  ]
+}
