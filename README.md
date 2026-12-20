@@ -12,6 +12,7 @@
 |---|---|---|---|
 | [Capital Gamer](https://capitalgamer.com.br/) | Games, hardware, lançamentos e guias técnicos | [Calculadora GTA 6: Meu PC Roda?](https://capitalgamer.com.br/gta-6/meu-pc-roda/) | [feed](https://capitalgamer.com.br/feed/) |
 | [Brasília Indica](https://brasiliaindica.com/) | Gastronomia, restaurantes, bares e agenda cultural do DF | [Agenda Cultural de Brasília](https://brasiliaindica.com/agenda/) | [feed.xml](https://brasiliaindica.com/feed.xml) |
+| [Gastronomia BSB](https://gastronomiabsb.com.br/) | Guia curado de restaurantes, bares e regiões gastronômicas de Brasília | [Guia por Regiões do DF](https://gastronomiabsb.com.br/regiao/asa-sul/) | [sitemap.xml](https://gastronomiabsb.com.br/sitemap.xml) |
 | [Qual a Boa em Brasília](https://qualaboaembrasilia.com.br/) | Roteiros de fim de semana, shows, bares e programação no DF | [Home / Programação](https://qualaboaembrasilia.com.br/) | [feed.xml](https://qualaboaembrasilia.com.br/feed.xml) |
 | [Guia BSB](https://guiabsb.digital/) | Guia de empresas, gastronomia, parques, cinema e eventos no DF | [Eventos](https://guiabsb.digital/eventos) · [Parques](https://guiabsb.digital/parques) | [feed.xml](https://guiabsb.digital/feed.xml) |
 | [Lago Corumbá](https://lagocorumba.com/) | Guia turístico, condomínios, pousadas e lazer no Lago Corumbá IV | [Guia Lago Corumbá IV](https://lagocorumba.com/) | [feed.xml](https://lagocorumba.com/feed.xml) |
