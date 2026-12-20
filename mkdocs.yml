@@ -1,0 +1,11 @@
+site_name: Diretório Aberto — 18 Portais Locais e Guias do Brasil
+site_description: Documentação técnica, feeds RSS, manifestos llms.txt e padrão Agent-Native dos 18 portais da rede editorial NYX Marketing.
+site_url: https://portais-locais-brasil.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/portais-locais-brasil
+theme:
+  name: readthedocs
+nav:
+  - Visão Geral (18 Portais): index.md
+  - Distrito Federal e Guias: distrito-federal.md
+  - Portais Regionais Brasil: portais-regionais.md
+  - Padrão Agent-Native e IA: arquitetura-agent-native.md
