@@ -9,3 +9,7 @@ nav:
   - Distrito Federal e Guias: distrito-federal.md
   - Portais Regionais Brasil: portais-regionais.md
   - Padrão Agent-Native e IA: arquitetura-agent-native.md
+
+# GitHub Pages usa o HTML estático. A documentação é gerada a partir do Markdown.
+exclude_docs: |
+  /index.html

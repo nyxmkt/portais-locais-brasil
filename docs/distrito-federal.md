@@ -27,7 +27,7 @@ Agenda cultural, shows, roteiros gastronômicos e o que fazer em Brasília.
 Guia de restaurantes, bares, eventos, passeios e agenda semanal por região do DF.
 
 - **Site oficial:** [https://qualaboaembrasilia.com.br/](https://qualaboaembrasilia.com.br/)
-- **Hub de destaque:** [https://qualaboaembrasilia.com.br/agenda/](https://qualaboaembrasilia.com.br/agenda/)
+- [Passeios em Brasília e no Entorno](https://qualaboaembrasilia.com.br/passeios/) · Compare passeios pelo acesso, preço e horário. Para eventos com data marcada, use a agenda. [Agenda de eventos](https://qualaboaembrasilia.com.br/agenda/)
 - **Feed RSS:** [https://qualaboaembrasilia.com.br/feed.xml](https://qualaboaembrasilia.com.br/feed.xml) · **llms.txt:** [https://qualaboaembrasilia.com.br/llms.txt](https://qualaboaembrasilia.com.br/llms.txt)
 
 ## [Lago Corumbá](https://lagocorumba.com/)
@@ -55,26 +55,26 @@ Guia completo do Parque da Cidade Sarah Kubitschek e parques do Distrito Federal
 Guia prático de eventos, parques, utilidades, vagas, concursos e serviços em Brasília.
 
 - **Site oficial:** [https://guiabsb.digital/](https://guiabsb.digital/)
-- **Hub de destaque:** [https://guiabsb.digital/eventos](https://guiabsb.digital/eventos)
+- [Parques por atividade](https://guiabsb.digital/parques) · Filtre os parques do Distrito Federal por trilha, ciclovia, parquinho ou quadra e confira os horários. [Eventos](https://guiabsb.digital/eventos)
 - **Feed RSS:** [https://guiabsb.digital/feed.xml](https://guiabsb.digital/feed.xml) · **llms.txt:** [https://guiabsb.digital/llms.txt](https://guiabsb.digital/llms.txt)
 
 ## [Radar Águas Claras](https://radaraguasclaras.com.br/)
 Jornalismo hiperlocal de Águas Claras, Vicente Pires, Arniqueira e Taguatinga no DF.
 
 - **Site oficial:** [https://radaraguasclaras.com.br/](https://radaraguasclaras.com.br/)
-- **Hub de destaque:** [https://radaraguasclaras.com.br/](https://radaraguasclaras.com.br/)
-- **Feed RSS:** [https://radaraguasclaras.com.br/feed.xml](https://radaraguasclaras.com.br/feed.xml) · **llms.txt:** [https://radaraguasclaras.com.br/llms.txt](https://radaraguasclaras.com.br/llms.txt)
+- [Serviços em Águas Claras](https://radaraguasclaras.com.br/editoria/servico) · Veja prazos, horários de atendimento e inscrições para moradores da região.
+- **Feed RSS:** [https://radaraguasclaras.com.br/feed](https://radaraguasclaras.com.br/feed) · **llms.txt:** [https://radaraguasclaras.com.br/llms.txt](https://radaraguasclaras.com.br/llms.txt)
 
-## [Distrito News](https://distritonews.com/)
+## [DistritoNews](https://distritonews.com/)
 Notícias do Distrito Federal, cidades, mobilidade e serviços locais.
 
 - **Site oficial:** [https://distritonews.com/](https://distritonews.com/)
-- **Hub de destaque:** [https://distritonews.com/](https://distritonews.com/)
-- **Feed RSS:** [https://distritonews.com/rss.xml](https://distritonews.com/rss.xml) · **llms.txt:** [https://distritonews.com/llms.txt](https://distritonews.com/llms.txt)
+- [Transportes e cidades do Entorno](https://distritonews.com/entorno) · Acompanhe as ligações entre os municípios goianos e o Distrito Federal, incluindo propostas de novas rotas.
+- **Feed RSS:** [https://distritonews.com/feed.xml](https://distritonews.com/feed.xml) · **llms.txt:** [https://distritonews.com/llms.txt](https://distritonews.com/llms.txt)
 
 ## [Daqui de Brasília](https://daquidebrasilia.com.br/)
 Cotidiano, cultura, lazer e notícias locais de Brasília e regiões administrativas.
 
 - **Site oficial:** [https://daquidebrasilia.com.br/](https://daquidebrasilia.com.br/)
-- **Hub de destaque:** [https://daquidebrasilia.com.br/](https://daquidebrasilia.com.br/)
-- **Feed RSS:** [https://daquidebrasilia.com.br/rss.xml](https://daquidebrasilia.com.br/rss.xml) · **llms.txt:** [https://daquidebrasilia.com.br/llms.txt](https://daquidebrasilia.com.br/llms.txt)
+- [Cultura e lazer em Brasília](https://daquidebrasilia.com.br/cultura-lazer) · Encontre shows, peças e exposições. Confira o local e as regras de entrada de cada evento.
+- **Feed RSS:** [https://daquidebrasilia.com.br/feed.xml](https://daquidebrasilia.com.br/feed.xml) · **llms.txt:** [https://daquidebrasilia.com.br/llms.txt](https://daquidebrasilia.com.br/llms.txt)

@@ -1,6 +1,6 @@
 # Portais Locais, Guias de Cidade & Cultura Digital no Brasil (Catálogo Aberto 2026)
 
-Índice técnico e editorial aberto de **17 veículos independentes brasileiros** (jornalismo local, guias de cidade, cultura, turismo, games, tecnologia e serviços públicos) com suporte a **RSS/MRSS**, **WebSub**, **IndexNow**, **Schema.org JSON-LD**, **`/llms.txt`**, **`Accept: text/markdown`**, **SEP-1649 MCP Server Card** e **WebMCP**.
+Este catálogo reúne **18 sites da rede NYX**. Escolha um guia ou uma seção para consultar agora. Se preferir acompanhar as próximas publicações, copie o endereço do link RSS de cada site para o seu leitor.
 
 **Versão Web (HTML aberto):** [https://nyxmkt.github.io/portais-locais-brasil/](https://nyxmkt.github.io/portais-locais-brasil/)
 
@@ -8,31 +8,31 @@
 
 ## 1. Brasília, Distrito Federal, Turismo, Cultura & Games
 
-| Portal | Foco editorial | Hub principal / ferramenta | Feed RSS |
+| Portal | Foco editorial | Guias e ferramentas | Feed RSS |
 |---|---|---|---|
-| [Capital Gamer](https://capitalgamer.com.br/) | Games, hardware, lançamentos e guias técnicos | [Calculadora GTA 6: Meu PC Roda?](https://capitalgamer.com.br/gta-6/meu-pc-roda/) | [feed](https://capitalgamer.com.br/feed/) |
-| [Brasília Indica](https://brasiliaindica.com/) | Gastronomia, restaurantes, bares e agenda cultural do DF | [Agenda Cultural de Brasília](https://brasiliaindica.com/agenda/) | [feed.xml](https://brasiliaindica.com/feed.xml) |
-| [Gastronomia BSB](https://gastronomiabsb.com.br/) | Guia curado de restaurantes, bares e regiões gastronômicas de Brasília | [Guia por Regiões do DF](https://gastronomiabsb.com.br/regiao/asa-sul/) | [sitemap.xml](https://gastronomiabsb.com.br/sitemap.xml) |
-| [Qual a Boa em Brasília](https://qualaboaembrasilia.com.br/) | Roteiros de fim de semana, shows, bares e programação no DF | [Home / Programação](https://qualaboaembrasilia.com.br/) | [feed.xml](https://qualaboaembrasilia.com.br/feed.xml) |
-| [Guia BSB](https://guiabsb.digital/) | Guia de empresas, gastronomia, parques, cinema e eventos no DF | [Eventos](https://guiabsb.digital/eventos) · [Parques](https://guiabsb.digital/parques) | [feed.xml](https://guiabsb.digital/feed.xml) |
-| [Lago Corumbá](https://lagocorumba.com/) | Guia turístico, condomínios, pousadas e lazer no Lago Corumbá IV | [Guia Lago Corumbá IV](https://lagocorumba.com/) | [feed.xml](https://lagocorumba.com/feed.xml) |
-| [TV Parque](https://tvparque.com/) | Guia completo e notícias do Parque da Cidade Sarah Kubitschek | [O que fazer no Parque](https://tvparque.com/o-que-fazer/) | [feed.xml](https://tvparque.com/feed.xml) |
-| [Radar Águas Claras](https://radaraguasclaras.com.br/) | Cobertura hiperlocal, comércio e mobilidade de Águas Claras (DF) | [Notícias Águas Claras](https://radaraguasclaras.com.br/) | [feed.xml](https://radaraguasclaras.com.br/feed.xml) |
-| [Daqui de Brasília](https://daquidebrasilia.com.br/) | Cultura, gastronomia, passeios e agenda urbana no DF | [Cultura e Lazer](https://daquidebrasilia.com.br/cultura-lazer) | [feed.xml](https://daquidebrasilia.com.br/feed.xml) |
-| [SouBrasília](https://soubrasilia.com/) | Jornalismo do DF, serviços públicos e utilidades do cidadão | [Central de Serviços DF](https://soubrasilia.com/servicos/) · [IR 2027](https://soubrasilia.com/servicos/tabela-ir-2027-isencao-5-mil/) | [feed](https://soubrasilia.com/feed/) |
+| [Capital Gamer](https://capitalgamer.com.br/) | Games, hardware, lançamentos e guias técnicos | [Calendário de lançamentos](https://capitalgamer.com.br/lancamentos/) · [Calculadora GTA 6: Meu PC Roda?](https://capitalgamer.com.br/gta-6/meu-pc-roda/) | [RSS](https://capitalgamer.com.br/feed/) |
+| [Brasília Indica](https://brasiliaindica.com/) | Gastronomia, restaurantes, bares e agenda cultural do DF | [Agenda Cultural de Brasília](https://brasiliaindica.com/agenda/) | [RSS](https://brasiliaindica.com/feed.xml) |
+| [Gastronomia BSB](https://gastronomiabsb.com.br/) | Guia curado de restaurantes, bares e regiões gastronômicas de Brasília | [Guia por Regiões do DF](https://gastronomiabsb.com.br/regiao/asa-sul/) | [RSS](https://gastronomiabsb.com.br/feed.xml) |
+| [Qual a Boa em Brasília](https://qualaboaembrasilia.com.br/) | Roteiros de fim de semana, shows, bares e programação no DF | [Passeios em Brasília e no Entorno](https://qualaboaembrasilia.com.br/passeios/) | [RSS](https://qualaboaembrasilia.com.br/feed.xml) |
+| [Guia BSB](https://guiabsb.digital/) | Guia de empresas, gastronomia, parques, cinema e eventos no DF | [Parques por atividade](https://guiabsb.digital/parques) · [Eventos](https://guiabsb.digital/eventos) | [RSS](https://guiabsb.digital/feed.xml) |
+| [Lago Corumbá](https://lagocorumba.com/) | Guia turístico, condomínios, pousadas e lazer no Lago Corumbá IV | [Mapa do lago](https://lagocorumba.com/mapa/) | [RSS](https://lagocorumba.com/feed.xml) |
+| [TV Parque](https://tvparque.com/) | Guia completo e notícias do Parque da Cidade Sarah Kubitschek | [O que fazer no Parque](https://tvparque.com/o-que-fazer/) | [RSS](https://tvparque.com/feed.xml) |
+| [Radar Águas Claras](https://radaraguasclaras.com.br/) | Cobertura hiperlocal, comércio e mobilidade de Águas Claras (DF) | [Serviços em Águas Claras](https://radaraguasclaras.com.br/editoria/servico) | [RSS](https://radaraguasclaras.com.br/feed) |
+| [Daqui de Brasília](https://daquidebrasilia.com.br/) | Cultura, gastronomia, passeios e agenda urbana no DF | [Cultura e lazer em Brasília](https://daquidebrasilia.com.br/cultura-lazer) | [RSS](https://daquidebrasilia.com.br/feed.xml) |
+| [SouBrasília](https://soubrasilia.com/) | Jornalismo do DF, serviços públicos e utilidades do cidadão | [Central de Serviços DF](https://soubrasilia.com/servicos/) · [IR 2027](https://soubrasilia.com/servicos/tabela-ir-2027-isencao-5-mil/) | [RSS](https://soubrasilia.com/feed/) |
 
 ## 2. Jornalismo Regional, Política, Economia & IA
 
-| Portal | Região / Tema | Hub principal | Feed RSS |
+| Portal | Região / Tema | Onde começar | Feed RSS |
 |---|---|---|---|
-| [DistritoNews](https://distritonews.com/) | Política distrital, GDF, CLDF, economia e Entorno do DF | [Política e Cidades](https://distritonews.com/) | [feed.xml](https://distritonews.com/feed.xml) |
-| [Resenhando](https://resenhando.org/) | Análises, colunas e opinião sobre política e economia nacional | [Opinião e Análises](https://resenhando.org/) | [feed.xml](https://resenhando.org/feed.xml) |
-| [Foco Goiânia](https://focogoiania.com/) | Notícias locais, serviços e agenda de Goiânia e Goiás | [Goiânia em Foco](https://focogoiania.com/) | [feed.xml](https://focogoiania.com/feed.xml) |
-| [Vix News](https://vixnews.com/) | Jornalismo local da Grande Vitória e Espírito Santo | [Notícias ES](https://vixnews.com/) | [feed.xml](https://vixnews.com/feed.xml) |
-| [Zona Sul Online](https://zonasulonline.com.br/) | Cobertura hiperlocal da Zona Sul de Porto Alegre (RS) | [Bairros e Serviços POA](https://zonasulonline.com.br/) | [feed.xml](https://zonasulonline.com.br/feed.xml) |
-| [Uberlândia.net](https://uberlandia.net/) | Notícias e utilidade pública de Uberlândia e Triângulo Mineiro | [Uberlândia e Região](https://uberlandia.net/) | [feed.xml](https://uberlandia.net/feed.xml) |
-| [Aceleracionismo.org](https://aceleracionismo.org/) | Filosofia da tecnologia, e/acc e IA aplicada a empresas | [O que é aceleracionismo](https://aceleracionismo.org/blog/o-que-e-aceleracionismo/) · [Calculadora ROI IA](https://aceleracionismo.org/calculadora-roi-ia/) | [sitemap.xml](https://aceleracionismo.org/sitemap.xml) |
-| [NYX Marketing](https://nyxmarketing.com.br/) | Agência 360, SEO técnico, tráfego pago e produção em Brasília | [SEO em Brasília](https://nyxmarketing.com.br/seo-brasilia/) | [sitemap.xml](https://nyxmarketing.com.br/sitemap.xml) |
+| [DistritoNews](https://distritonews.com/) | Política distrital, GDF, CLDF, economia e Entorno do DF | [Transportes e cidades do Entorno](https://distritonews.com/entorno) | [RSS](https://distritonews.com/feed.xml) |
+| [Resenhando](https://resenhando.org/) | Análises, colunas e opinião sobre política e economia nacional | [Safras e comércio agrícola](https://resenhando.org/agronegocio) | [RSS](https://resenhando.org/feed.xml) |
+| [Foco Goiânia](https://focogoiania.com/) | Notícias locais, serviços e agenda de Goiânia e Goiás | [Jardim Botânico de Goiânia](https://focogoiania.com/bairros/jardim-botanico-goiania-guia-trilha-jequitiba-horto-medicinal/) | [RSS](https://focogoiania.com/feed.xml) |
+| [Vix News](https://vixnews.com/) | Jornalismo local da Grande Vitória e Espírito Santo | [Passeios em Vitória por dia da semana](https://vixnews.com/turismo/o-que-fazer-em-vitoria-passeios-preco-horario/) | [RSS](https://vixnews.com/feed.xml) |
+| [Zona Sul Online](https://zonasulonline.com.br/) | Cobertura hiperlocal da Zona Sul de Porto Alegre (RS) | [Quadras da Orla do Guaíba](https://zonasulonline.com.br/guaiba/orla-do-guaiba-trechos-o-que-fazer-guia/) | [RSS](https://zonasulonline.com.br/feed.xml) |
+| [Uberlândia.net](https://uberlandia.net/) | Notícias e utilidade pública de Uberlândia e Triângulo Mineiro | [Como chegar ao aeroporto de Uberlândia](https://uberlandia.net/mobilidade/aeroporto-de-uberlandia-novo-terminal-como-chegar-a229/) | [RSS](https://uberlandia.net/feed.xml) |
+| [Aceleracionismo.org](https://aceleracionismo.org/) | Filosofia da tecnologia, e/acc e IA aplicada a empresas | [Biblioteca de aceleracionismo](https://aceleracionismo.org/livros/) · [O que é aceleracionismo](https://aceleracionismo.org/blog/o-que-e-aceleracionismo/) · [Calculadora ROI IA](https://aceleracionismo.org/calculadora-roi-ia/) | [RSS](https://aceleracionismo.org/blog/feed.xml) |
+| [NYX Marketing](https://nyxmarketing.com.br/) | Agência 360, SEO técnico, tráfego pago e produção em Brasília | [SEO em Brasília](https://nyxmarketing.com.br/seo-brasilia/) | [RSS](https://nyxmarketing.com.br/feed.xml) |
 
 ---
 
